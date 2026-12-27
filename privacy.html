@@ -380,11 +380,12 @@ x.addEventListener("click",function(){bar.hidden=true;try{localStorage.setItem("
   <h2>9. This website</h2>
   <p>This site is static and hosted on GitHub Pages. It sets no cookies and has no analytics.
     It remembers your theme and language choice in your browser's local storage; that never leaves
-    your browser.
+    your browser. To show its short opening animation only once per visit, it also keeps a small mark in your
+    browser's session storage. This mark is deleted when you close the tab, and it is never sent anywhere.
     GitHub may log your IP address when you visit (see the
     <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
     Privacy Statement</a>). The fonts are served from this site itself; nothing is loaded from
-    other servers. Our second address, <code>utkualsir.github.io/sharkyclips-site</code>, works the same way; its page
+    other servers. Our second address, <code>utkualsir.github.io/sharkyclips-site</code>, works the same way, without the opening; its page
     <code>/connect/instagram.html</code> only forwards an Instagram sign-in
     code to the app on your own computer, as described above.</p>
 
