@@ -1,0 +1,17 @@
+{
+ "version": "1.2.135",
+ "files": {
+  "setup": {
+   "name": "SharkyClips-Setup-1.2.135.exe",
+   "url": "https://github.com/utkualsir/sharkyclips/releases/download/v1.2.135/SharkyClips-Setup-1.2.135.exe",
+   "sha256": "1d2cfc58a25b5fe3ed42dff67496d56517faf7a539df20fc81078acf9b0f73ef",
+   "bytes": 397999356
+  },
+  "install_sh": {
+   "name": "install.sh",
+   "url": "https://github.com/utkualsir/sharkyclips/releases/download/v1.2.135/install.sh",
+   "sha256": "aa2566cc04cf462b0eaf2b07cb3d68afd43e61d5536005077f3af5c6ef6e01c1",
+   "bytes": 14994
+  }
+ }
+}
