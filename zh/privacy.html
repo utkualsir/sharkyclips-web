@@ -56,12 +56,13 @@ document.getElementById("langhint-text").textContent=h.t;go.textContent=h.go;go.
 go.addEventListener("click",function(){try{localStorage.setItem("sc-lang",pick)}catch(e){}});
 x.addEventListener("click",function(){bar.hidden=true;try{localStorage.setItem("sc-lang",me)}catch(e){}});bar.hidden=false})();</script>
 <main id="main">
-<div class="wrap narrow doc"><div class="page-head" style="padding-bottom:0"><h1>隐私政策</h1></div><div class="callout"><h2 style="margin-top:0;font-size:20px">简而言之</h2><ul><li>SharkyClips 在你的电脑上运行。没有账号、没有追踪，也没有接收你视频的服务器。</li><li>你的视频、文字稿、短片和 YouTube 数据都留在你的电脑上。SharkyClips 的开发者不会收到任何这些内容。</li><li>应用只在你发起的操作时联网：下载、更新，以及分享到 YouTube、TikTok 或 Instagram。</li><li>YouTube 是可选的。可在设置中断开连接，或在 Google 账号中移除访问权限。</li><li>在你点击<b>分享</b>或自己开启<b>自动驾驶</b>之前，不会分享任何内容。自动驾驶默认关闭，并且只分享到 YouTube。</li></ul><p class="small muted">下面的完整文本为英文，以英文文本为准。</p></div><h2>频道风格：会从你的 YouTube 频道读取什么</h2><ul><li><b>读取什么：</b>你自己频道上视频的标题、说明、标签、观看次数、时长、类别、发布日期和公开范围（包括不是通过 SharkyClips 上传的视频），以及频道的名称、ID 和视频数量。不会读取你的评论、订阅者、观看记录或他人的频道，也不会更改任何内容。</li><li><b>为什么：</b>了解你的写作方式，让 SharkyClips 建议的标题、说明和标签更像你写的。没有其他用途。</li><li><b>什么时候：</b>只有在你自己于工作室 → 品牌套件 → 频道风格中开始分析之后。之后在 YouTube 保持连接期间每周更新一次。</li><li><b>权限：</b><code>youtube</code>，这是 SharkyClips 向 Google 申请的唯一权限。</li><li><b>保存在哪里：</b>只保存在你的电脑上的 SharkyClips 设置文件夹里。我们从不接收这些数据。</li><li><b>什么时候删除：</b>你断开 YouTube 连接时立即删除；如果 Google 结束了登录而你没有重新连接，7 天后删除；只要 30 天没有更新，也会删除。由它生成的一切（分析、摘要和示例标题）会一起删除。只保留你自己输入的备注和规则。</li></ul><h2>登录 TikTok 和 Instagram：我们的小型登录服务</h2><ul><li><b>为什么需要它：</b>TikTok 和 Meta 只有在使用应用的密钥时才会完成登录。这个密钥不能放在你电脑上的应用里，所以保存在我们的一个小服务中（Cloudflare Worker）。</li><li><b>哪些内容会经过它：</b>当你连接 TikTok、Instagram 或 Facebook 时：一次性登录代码，以及平台返回的访问令牌。对于 TikTok，还包括更新登录时（应用运行期间大约每一到两小时一次）和你点击“断开连接”时。</li><li><b>它保存什么：</b>什么都不保存。代码和令牌只是转交，不会存储，也不会写入日志。为我们运行该服务的 Cloudflare 会像任何网站一样看到你的 IP 地址；我们只用它来限制每分钟的请求次数。</li><li><b>哪些内容绝不会经过它：</b>你的视频、文字、帖子和密码，以及任何与 YouTube 有关的内容。你的电脑会把片段直接发送给平台。</li><li><b>令牌保存在哪里：</b>只在你的电脑上，并且经过加密。</li></ul><h2>您自己的 Zernio 或 Upload-Post 密钥（可选）</h2><p>如果您愿意，SharkyClips 可以通过 Zernio 发布到 Instagram 和 TikTok，通过 Upload-Post 发布到 Facebook 主页。在您自己开通账号并把密钥粘贴到“设置 → 账号”之前，此功能是关闭的。</p><ul><li><b>发送什么：</b>仅在您分享到那里时：视频、封面图片、带话题标签的文字、您为该帖子所做的选择以及目标账号。</li><li><b>读取什么：</b>您在那里连接了哪些账号、还剩多少次免费发布，以及您的帖子是否已上线。</li><li><b>您的 YouTube 数据绝不会经过这条路径。</b></li><li><b>密钥</b>加密保存在您的电脑上，只会发送给它自己的服务。</li><li><b>如何关闭：</b>在“设置 → 账号”的卡片上点击“断开连接”。密钥会立即从您的电脑上删除。</li><li><b>它们的隐私政策：</b> <a href="https://zernio.com/privacy-policy">Zernio</a>, <a href="https://www.upload-post.com/data-and-privacy-policy/">Upload-Post</a></li></ul><div lang="en"><h2 style="font-size:30px">Privacy policy</h2>
-  <p class="meta">Effective 10 November 2026<span class="sep" aria-hidden="true"></span>Last updated 27 December 2026</p>
+<div class="wrap narrow doc"><div class="page-head" style="padding-bottom:0"><h1>隐私政策</h1></div><div class="callout"><h2 style="margin-top:0;font-size:20px">简而言之</h2><ul><li>SharkyClips 在你的电脑上运行。没有账号、没有追踪，也没有接收你视频的服务器。</li><li>你的视频、文字稿、短片和 YouTube 数据都留在你的电脑上。SharkyClips 的开发者不会收到任何这些内容，除非你自己发给我们，例如写在邮件里。</li><li>应用只在你发起的操作时联网：下载、更新，以及分享到 YouTube、TikTok 或 Instagram。</li><li>YouTube 是可选的。可在设置中断开连接，或在 Google 账号中移除访问权限。</li><li>在你点击<b>分享</b>或自己开启<b>自动驾驶</b>之前，不会分享任何内容。自动驾驶默认关闭，并且只分享到 YouTube。</li></ul><p class="small muted">下面的完整文本为英文，以英文文本为准。</p></div><h2>频道风格：会从你的 YouTube 频道读取什么</h2><ul><li><b>读取什么：</b>你自己频道上视频的标题、说明、标签、观看次数、时长、类别、发布日期和公开范围（包括不是通过 SharkyClips 上传的视频），以及频道的名称、ID 和视频数量。不会读取你的评论、订阅者、观看记录或他人的频道，也不会更改任何内容。</li><li><b>为什么：</b>了解你的写作方式，让 SharkyClips 建议的标题、说明和标签更像你写的。没有其他用途。</li><li><b>什么时候：</b>只有在你自己于工作室 → 品牌套件 → 频道风格中开始分析之后。之后在 YouTube 保持连接期间每周更新一次。</li><li><b>权限：</b><code>youtube</code>，这是 SharkyClips 向 Google 申请的唯一权限。</li><li><b>保存在哪里：</b>只保存在你的电脑上的 SharkyClips 设置文件夹里。我们从不接收这些数据。</li><li><b>什么时候删除：</b>你断开 YouTube 连接时立即删除；如果 Google 结束了登录而你没有重新连接，7 天后删除；只要 30 天没有更新，也会删除。由它生成的一切（分析、摘要和示例标题）会一起删除。只保留你自己输入的备注和规则。</li></ul><h2>登录 TikTok 和 Instagram：我们的小型登录服务</h2><ul><li><b>为什么需要它：</b>TikTok 和 Meta 只有在使用应用的密钥时才会完成登录。这个密钥不能放在你电脑上的应用里，所以保存在我们的一个小服务中（Cloudflare Worker）。</li><li><b>哪些内容会经过它：</b>当你连接 TikTok、Instagram 或 Facebook 时：一次性登录代码，以及平台返回的访问令牌。对于 TikTok，还包括更新登录时（应用运行期间大约每一到两小时一次）和你点击“断开连接”时。</li><li><b>它保存什么：</b>什么都不保存。代码和令牌只是转交，不会存储，也不会写入日志。为我们运行该服务的 Cloudflare 会像任何网站一样看到你的 IP 地址；我们只用它来限制每分钟的请求次数。</li><li><b>哪些内容绝不会经过它：</b>你的视频、文字、帖子和密码，以及任何与 YouTube 有关的内容。你的电脑会把片段直接发送给平台。</li><li><b>令牌保存在哪里：</b>只在你的电脑上，并且经过加密。</li></ul><h2>您自己的 Zernio 或 Upload-Post 密钥（可选）</h2><p>如果您愿意，SharkyClips 可以通过 Zernio 发布到 Instagram 和 TikTok，通过 Upload-Post 发布到 Facebook 主页。在您自己开通账号并把密钥粘贴到“设置 → 账号”之前，此功能是关闭的。</p><ul><li><b>发送什么：</b>仅在您分享到那里时：视频、封面图片、带话题标签的文字、您为该帖子所做的选择以及目标账号。</li><li><b>读取什么：</b>您在那里连接了哪些账号、还剩多少次免费发布，以及您的帖子是否已上线。</li><li><b>您的 YouTube 数据绝不会经过这条路径。</b></li><li><b>密钥</b>加密保存在您的电脑上，只会发送给它自己的服务。</li><li><b>如何关闭：</b>在“设置 → 账号”的卡片上点击“断开连接”。密钥会立即从您的电脑上删除。</li><li><b>它们的隐私政策：</b> <a href="https://zernio.com/privacy-policy">Zernio</a>, <a href="https://www.upload-post.com/data-and-privacy-policy/">Upload-Post</a></li></ul><h2>当你给我们发邮件时</h2><ul><li><b>我们能看到：</b>你的邮箱地址，以及你写的内容和附件。</li><li><b>用途：</b>只用来回复你和解决问题。不做广告，不加入名单，不与他人分享。</li><li><b>删除：</b>告诉我们，我们就删除你的邮件和我们的回复。</li><li><b>传送途径：</b>发往 support@sharkyclips.com 和 destek@sharkyclips.com 的邮件经由 Cloudflare 转发到我们在 Google 的 Gmail 邮箱。它们的隐私政策：<a href='https://www.cloudflare.com/privacypolicy/'>Cloudflare</a>、<a href='https://policies.google.com/privacy'>Google</a>。</li><li><b>应用</b>不会自行发送任何邮件。它只准备文字；你先看到内容，再由你发送。</li></ul><div lang="en"><h2 style="font-size:30px">Privacy policy</h2>
+  <p class="meta">Effective 10 November 2026<span class="sep" aria-hidden="true"></span>Last updated 2 January 2027</p>
 
   <p class="callout"><b>Short version:</b> SharkyClips runs on your computer. It has no
     account, no telemetry and no server that gets your videos. Your videos, transcripts, clips and YouTube data stay on your
-    computer; a clip only leaves it when you share it. The people who make SharkyClips never receive any of it.
+    computer; a clip only leaves it when you share it. The people who make SharkyClips receive none of it,
+    unless you send it to us yourself, for example in <a href="#contact">an e-mail</a>.
     Only when you connect TikTok, Instagram or Facebook, the sign-in passes through a
     <a href="#sign-in-service">small service of ours</a> that keeps nothing.</p>
 
@@ -136,9 +137,12 @@ x.addEventListener("click",function(){bar.hidden=true;try{localStorage.setItem("
     <li>Zernio and Upload-Post, only if you enter <b>your own key</b> for them in Settings → Accounts:
       see <a href="#own-key">Your own Zernio or Upload-Post key</a> below.</li>
   </ul>
-  <p>"Send feedback" (in Settings and in error messages) opens a GitHub page in your browser with
-    the app version and your system (for example "Windows 11") filled in. Nothing is sent until you
-    submit it there yourself, and you can change or remove anything before you do.</p>
+  <p>"Send feedback" (in Settings and in error messages) prepares a message to us: the app version and your system (for
+    example "Windows 11"), and for a problem also the error, what the app did last, your processor and graphics card and, if
+    you leave it ticked, the last lines of the app's log. Passwords, keys, e-mail addresses, user names, folders and channel
+    links are hidden in it. You see it first. It opens as an e-mail in your own mail program or in Gmail, or as a form on
+    GitHub. The app sends nothing by itself: nothing leaves your computer until you send it there, and you can change or
+    remove anything before you do. What happens with an e-mail to us is in <a href="#contact">section 12</a>.</p>
   <p>The app contains no analytics, crash reporting, advertising or tracking code.</p>
 
   <h2 id="youtube">4. YouTube data</h2>
@@ -231,7 +235,8 @@ x.addEventListener("click",function(){bar.hidden=true;try{localStorage.setItem("
   </ul>
 
   <h3>Sharing</h3>
-  <p>We do not receive, sell, rent or share YouTube data or any other data. It is not used for
+  <p>We do not receive, sell, rent or share YouTube data or any other data the app works with. (Only what you write to us
+    yourself reaches us: <a href="#contact">section 12</a>.) It is not used for
     advertising and not transferred to anyone. (The sign-in to TikTok, Instagram and Facebook, never the one to Google,
     passes through our <a href="#sign-in-service">sign-in service</a>, which keeps nothing.) SharkyClips' use of information received from Google
     APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google
@@ -396,11 +401,22 @@ x.addEventListener("click",function(){bar.hidden=true;try{localStorage.setItem("
   <p>If this policy changes, the new version is published on this page with a new effective date,
     and the change is listed in the app's changelog.</p>
 
-  <h2>12. Contact</h2>
-  <p>Questions about this policy: open an issue on
-    <a href="https://github.com/utkualsir/sharkyclips-site/issues">GitHub</a>. For anything private,
-    use the <a href="https://github.com/utkualsir/sharkyclips-site/security/advisories/new">private
-    reporting form</a>.</p>
+  <h2 id="contact">12. Contact, and what happens with your e-mail</h2>
+  <p>Write to <a href="mailto:support@sharkyclips.com">support@sharkyclips.com</a> (in Turkish also
+    <a href="mailto:destek@sharkyclips.com">destek@sharkyclips.com</a>): questions about this policy, problems, ideas and
+    anything private.</p>
+  <ul>
+    <li><b>What we see:</b> your e-mail address and what you wrote or attached.</li>
+    <li><b>What we use it for:</b> only to answer you and to solve the problem. Not for advertising, not for a mailing
+      list, and we don't share it with anyone.</li>
+    <li><b>Deleting it:</b> tell us, and we delete your e-mail and our answers.</li>
+    <li><b>How it travels:</b> e-mail to these two addresses goes through Cloudflare (Email Routing) and is forwarded to our
+      mailbox at Gmail (Google). Both handle it under their own policies: the
+      <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a> and the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  </ul>
+  <p>You can also open an issue on <a href="https://github.com/utkualsir/sharkyclips/issues">GitHub</a>. Everybody can read
+    it there.</p>
 </div></div>
 </main>
 <footer>
